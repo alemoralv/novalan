@@ -1,0 +1,31 @@
+paths:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  output_dir: "data/output"
+  logs_dir: "logs"
+
+market:
+  source_files:
+    base_datos: "Analisis_precio_de_Lana.xlsx"
+    indicadores: "Analisis_Indicadores.xlsx"
+    confirmaciones: "CONTROL_DE_CONFIRMACIONES.xlsx"
+  # Micronajes del benchmark de mercado (enteros, de BaseDatos)
+  target_microns: [17, 18, 19, 20, 21, 22, 23]
+  # Micronajes reales que compra NOVALAN (medios, de Confirmaciones)
+  novalan_microns: [18.5, 19.5, 20.5, 21.0, 21.5, 22.5, 23.5]
+  # Mapeo de micronaje NOVALAN -> bucket de mercado mas cercano
+  micron_bucket_map:
+    16.5: 17
+    17.5: 17
+    18.5: 18
+    19.5: 19
+    20.5: 20
+    21.0: 21
+    21.5: 21
+    22.5: 22
+    23.5: 23
+    24.5: 24
+    25.5: 25
+
+frequency: "W-THU"
+currency: "USD"

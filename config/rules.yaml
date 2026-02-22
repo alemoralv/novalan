@@ -1,0 +1,14 @@
+weights:
+  trend: 0.20
+  volatility: 0.10
+  relative_value: 0.25
+  quality_spread: 0.10
+  fx: 0.15
+  inventory_urgency: 0.15
+  supplier_premium: 0.05
+
+thresholds:
+  buy_score: 0.60
+  wait_score: 0.30
+
+coverage_target_weeks: 10

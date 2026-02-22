@@ -1,0 +1,8 @@
+holdout_weeks: 52
+walk_forward_step: 4
+min_train_weeks: 80
+baselines:
+  - naive_monthly
+  - actual_novalan
+lot_size_kg: 22000
+lead_time_weeks: 12

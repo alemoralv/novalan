@@ -1,0 +1,10 @@
+pandas>=2.0
+openpyxl
+pyyaml
+numpy
+yfinance
+scipy
+matplotlib
+seaborn
+jsonschema
+scikit-learn
